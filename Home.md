@@ -1,6 +1,20 @@
 # Welcome!
 The Grand Combo is a standalone overhaul mod for Victoria 2 that tries intent to bring together all the greatest mods for Victoria 2! The goal is to improve historical accuracy, add flavour, and add more alt-history possibilities. We have a [Discord server](https://discord.gg/kTs7CEB) where you can report bugs, add suggestions, and discuss the mod.
-
+## Features
+* Dynamic Infamy
+* Dozens of new provinces, events, and decisions
+* New nations
+* New formable nations
+* New reforms
+* Improved politics
+* New UI
+* New terrains
+* New cultures
+* More realistic assimilation
+* Better map overlay
+* New music
+* Prettier flags
+* And much more!
 ## How do I install the mod?
 1. Click on [this link](https://github.com/JmanThunder/The-Grand-Combo/archive/master.zip) to download the latest stable release.
 2. Unzip the file called 'The-Grand-Combo-master.zip'. 
